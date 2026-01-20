@@ -17,12 +17,12 @@ class CartServiceTest extends TestCase
             ['price' => 20.0, 'quantity' => 4.0],
             ['price' => 22.0, 'quantity' => 1.0],
             ['price' => 5.0, 'quantity' => 4.0],
-            ['price' => 3.0, 'quantity' => 1.0],
+            ['price' => 4.0, 'quantity' => 1.0],
 
 
 
         ];
         $grandtotal = $CartService->calculateTotal($items);
-        $this->assertEquals(125, $grandtotal);
+        $this->assertEquals(126, $grandtotal);
     }
 }
